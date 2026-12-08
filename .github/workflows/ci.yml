@@ -41,7 +41,8 @@ jobs:
   # once it is green in CI for a sustained window.
   e2e:
     name: E2E (Playwright)
-    runs-on: ubuntu-latest
+    # Playwright does not yet support the ubuntu-latest (26.04) image
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
 
     steps:
